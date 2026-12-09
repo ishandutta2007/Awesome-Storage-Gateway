@@ -8,7 +8,7 @@
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 <br>
-![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Storage-Gateway?style=flat-square&color=gold)
+![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Storage-Gateway?style=flat-square&color=gold)
 ![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Storage-Gateway?style=flat-square&color=blue)
 ![GitHub issues](https://img.shields.io/github/issues/ishandutta2007/Awesome-Storage-Gateway?style=flat-square&color=red)
 ![GitHub license](https://img.shields.io/github/license/ishandutta2007/Awesome-Storage-Gateway?style=flat-square&color=green)
@@ -71,7 +71,7 @@ The **hybrid cloud storage gateway** market is estimated at **$8.2B (2024)** gro
 
 ## 💻 Open-Source GitHub Projects
 
-| Stars | Project | Description | Link |
+| GitHub_Stars | Project | Description | Link |
 |-------|---------|-------------|------|
 | [![Syncthing Stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers) | **🔄 Syncthing** | Continuous, decentralized open-source peer-to-peer file synchronization engine ideal for PeerGFS-style multi-office folder replication without central cloud lock-in. | [syncthing/syncthing](https://github.com/syncthing/syncthing) |
 | [![Rclone Stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers) | **🛠️ Rclone (Mount, Serve & Bisync)** | Indispensable open-source storage Swiss-army knife capable of mounting 70+ cloud object stores via FUSE, serving them over NFS/SMB/SFTP/WebDAV, and syncing with VFS caching. | [rclone/rclone](https://github.com/rclone/rclone) |
@@ -90,7 +90,7 @@ The **hybrid cloud storage gateway** market is estimated at **$8.2B (2024)** gro
 
 ### 🔧 Additional Strong Open-Source Options
 
-| Stars | Project | Description | Link |
+| GitHub_Stars | Project | Description | Link |
 |-------|---------|-------------|------|
 | [![GeeseFS Stars](https://img.shields.io/github/stars/geesefs/geesefs?style=social&color=white)](https://github.com/geesefs/geesefs/stargazers) | **🦢 GeeseFS** | High-speed open-source FUSE file system for S3 object storage (fork of Goofys) featuring aggressive read-ahead caching, parallel uploads, and improved POSIX compliance. | [geesefs/geesefs](https://github.com/geesefs/geesefs) |
 | [![Blobfuse2 Stars](https://img.shields.io/github/stars/Azure/azure-storage-fuse?style=social&color=white)](https://github.com/Azure/azure-storage-fuse/stargazers) | **🔷 Blobfuse2** | Official open-source virtual file system driver for Azure Blob Storage featuring local SSD/RAM file caching and high-throughput streaming. | [Azure/azure-storage-fuse](https://github.com/Azure/azure-storage-fuse) |
@@ -106,7 +106,7 @@ The **hybrid cloud storage gateway** market is estimated at **$8.2B (2024)** gro
 | [![Rclone WebUI Stars](https://img.shields.io/github/stars/rclone/rclone-webui-react?style=social&color=white)](https://github.com/rclone/rclone-webui-react/stargazers) | **🌐 rclone-webui / RcloneView** | Managing hybrid cloud mounts, bandwidth schedules, and VFS cache metrics through a browser interface. | [rclone/rclone-webui-react](https://github.com/rclone/rclone-webui-react) |
 | [![RcloneBrowser Stars](https://img.shields.io/github/stars/kapitainsky/RcloneBrowser?style=social&color=white)](https://github.com/kapitainsky/RcloneBrowser/stargazers) | **🖥️ RcloneBrowser** | Cross-platform GUI for Rclone enabling visual management of cloud storage mounts, sync jobs, and bandwidth limits. | [kapitainsky/RcloneBrowser](https://github.com/kapitainsky/RcloneBrowser) |
 
-*Sorted by GitHub stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
 **Frameworks for building custom systems**: Combine **JuiceFS** or **Mountpoint for Amazon S3** (POSIX object-storage mounting with local NVMe/SSD caching), **Samba + NFS-Ganesha** (SMB/NFS protocol gateway export), **Rclone** (multi-cloud sync & tiering), and **TrueNAS SCALE** (ZFS edge appliance management) for a complete open-source Storage Gateway stack.
 
